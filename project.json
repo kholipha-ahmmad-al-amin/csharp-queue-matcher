@@ -1,0 +1,17 @@
+{
+  "number": 94,
+  "name": "csharp-queue-matcher",
+  "title": "C Sharp Queue Matcher",
+  "niche": "priority queue for operations work",
+  "target_user": "operations learners",
+  "primary_skill": "C Sharp data structures",
+  "secondary_skills": "Matcher, validation, documentation, privacy-aware sample data",
+  "stack": "csharp",
+  "kind": "csharp",
+  "workflow": "rank candidates to needs using transparent feature overlap for priority queue for operations work.",
+  "input_data": "candidate and requirement records",
+  "expected_output": "ranked matches with explanations",
+  "uniqueness": "Domain csharp-queue addresses priority queue for operations work; workflow matcher uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 10,
+  "workflow_index": 4
+}
